@@ -1,17 +1,17 @@
-# ¿Qué prendas confunde un clasificador de imágenes?
+# Which clothing categories does an image classifier confuse?
 
 **Tomás Solís**
 
-Entrené una red neuronal convolucional (CNN) para clasificar prendas y accesorios en diez categorías. Quería saber si la exactitud global bastaba para decidir qué etiquetas de un catálogo convendría revisar. En la prueba final, el modelo acertó en **9.036 de 10.000 imágenes (90,36 %)**. En camisas acertó en **658 de 1.000 (65,8 %)**.
+I trained a convolutional neural network to classify clothing and accessories into ten categories. I wanted to know whether overall accuracy was enough to decide which catalog labels needed a second look. The model correctly classified **9,036 of 10,000 test images (90.36%)**. It recognized **658 of 1,000 shirts (65.8%)**.
 
-## Dónde se equivoca
+## Where the model made mistakes
 
-De las 1.000 camisas, la red etiquetó 170 como camisetas y 66 como pulóveres. Los abrigos fueron la segunda categoría más difícil, con 839 aciertos de 1.000. Si evaluara el modelo para un catálogo, empezaría revisando las confusiones entre camisas y camisetas. Antes de automatizar el etiquetado, repetiría la prueba con fotos reales de productos: Fashion-MNIST usa imágenes de solo 28 × 28 píxeles en escala de grises.
+Of the 1,000 shirts, the model labeled 170 as T-shirts/tops and 66 as pullovers. Coats were the second-hardest category, with 839 correct predictions out of 1,000. I would start a catalog review with shirt and T-shirt labels. Before automating tagging, I would repeat the evaluation on actual product photos. Fashion-MNIST uses 28 × 28 grayscale images.
 
-![Matriz de confusión de las diez categorías en el conjunto de prueba](matriz-confusion.png)
+![Confusion matrix showing true and predicted labels for all ten Fashion-MNIST categories](confusion-matrix.png)
 
-## Cómo elegí el modelo
+## How I selected the model
 
-Separé las imágenes en 48.000 para entrenamiento, 12.000 para validación y 10.000 para prueba. Comparé una CNN base, variantes de entrenamiento y regularización, y MobileNetV2. Elegí la CNN con Dropout y Batch Normalization por su exactitud en validación (90,87 %). En el notebook también exploré qué zonas de una imagen influyeron en la predicción mediante Grad-CAM.
+I used 48,000 images for training, 12,000 for validation, and 10,000 for testing. I compared a baseline CNN, training and regularization variants, and MobileNetV2. The CNN with dropout and batch normalization had the highest validation accuracy (90.87%). I also used Grad-CAM to explore which parts of an image contributed to a prediction.
 
-[Ver el notebook con código y resultados](prendas.ipynb) · [Abrir en Google Colab](https://colab.research.google.com/github/tomsolisesp/clasificacion-prendas-ecommerce/blob/main/prendas.ipynb) · [Datos originales de Fashion-MNIST, Zalando Research](https://github.com/zalandoresearch/fashion-mnist)
+[Explore the notebook](fashion-classification.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/tomsolisesp/ecommerce-fashion-classification/blob/main/fashion-classification.ipynb) · [Fashion-MNIST data from Zalando Research](https://github.com/zalandoresearch/fashion-mnist)
