@@ -1,45 +1,44 @@
 # Product classification with human review
 
-[![Tests](https://github.com/tomsolisesp/ai-product-classification/actions/workflows/tests.yml/badge.svg?branch=codex%2Fportfolio-improvements-2026-12-07)](https://github.com/tomsolisesp/ai-product-classification/actions/workflows/tests.yml)
+[![Tests](https://github.com/tomsolisesp/ai-product-classification/actions/workflows/tests.yml/badge.svg)](https://github.com/tomsolisesp/ai-product-classification/actions/workflows/tests.yml)
 
-Train a Fashion-MNIST CNN, export it as a Keras model and serve image classification through FastAPI. Product photos are always flagged for review because the training domain is 28×28 grayscale clothing images. Confidence is not a calibrated probability of correctness.
+A local catalog review app using pinned OpenAI CLIP image/text embeddings to suggest one of ten clothing/accessory categories. Product photographs retain RGB information. Every suggestion requires human review; the displayed relative score is not calibrated accuracy and unsupported categories can still receive a label.
 
-## Run
+## Run locally
 
 ```bash
 python3.11 -m venv .venv
 . .venv/bin/activate
-pip install -r requirements-dev.txt
-python -m product_classifier.train --epochs 8
-python -m pytest -q
+pip install -r requirements-photo.txt
+python -m product_classifier.photos
 uvicorn product_classifier.api:app --host 127.0.0.1 --port 8000
 ```
 
-Open localhost:8000 to upload an image; `/docs` describes the API. Training exports `artifacts/model.keras`, its SHA-256, a confusion matrix, per-class precision/recall/F1, and a validation-selected confidence threshold. The test set is used only after threshold selection. Previous notebook scores are retained in [original study](docs/original-study.md), not reported as new results.
+The explicit model-download command fetches approximately 605 MB from Hugging Face at the pinned revision in `product_classifier/photos.py`. Requests load only local weights; no paid provider or remote image inference is used. `PHOTO_MODEL_DIR` overrides the local directory. Missing weights return 503, with no fallback to the unsuitable grayscale CNN. Docker includes the weights: `docker build -t catalog-review .` and `docker run --rm -p 127.0.0.1:8000:8000 catalog-review`.
 
-## Architecture
+## Measured improvement
+
+The original Fashion-MNIST CNN and notebooks remain preserved; its accepted digitized-clothing accuracy was 94.36% at 89.84% coverage but it matched only 6/40 real catalog photos. See [baseline documentation](docs/fashion-mnist-baseline.md) and `artifacts/real-photo-evaluation.json`.
+
+CLIP matched 39/40 on that development sample. A separate, pre-labeled sample produced 37/37 top-1 matches across bag, sandal, sneaker and ankle boot. Three ambiguous boots were excluded before inference. Labels were visually reviewed by the assistant, not independently by humans. Related product styles occur, only four candidate classes are represented, and overlap with CLIP pretraining is unknown. This is not a claim of 100% general commercial accuracy. No prompts, weights or thresholds were tuned after the separate evaluation.
+
+Reproduce: `python -m product_classifier.photo_evaluation --download`. Manifest, inclusion decisions, source hashes, scores and per-class results are committed under `data/abo-holdout/` and `artifacts/clip-heldout.json`. The fixed acceptance gate was 80% overall and 50% per class, with human review mandatory.
+
+## Architecture and checks
 
 ```mermaid
 flowchart LR
- A[Fashion-MNIST] --> B[Stratified training / validation]
- B --> C[CNN and threshold selection]
- C --> D[Keras artifact and held-out metrics]
- D --> E[FastAPI image endpoint]
- E --> F[Suggested label and human review]
+ A[RGB image upload] --> B[Size validation and EXIF correction]
+ B --> C[Pinned local CLIP model]
+ D[Ten fixed category descriptions] --> C
+ C --> E[Relative category scores]
+ E --> F[Mandatory human review]
 ```
 
-## Real product photos
+Run `pip install pytest==8.4.0 httpx==0.28.1` and `python -m pytest -q`. Tests cover validation, domain-review policy, RGB API input, score semantics and missing-model errors. GitHub Actions additionally builds the container, starts it and invokes actual CLIP inference. Local browser validation uploads a real photo and checks the displayed result. Public hosting would require authentication, quotas and operational controls.
 
-A reproducible 40-photo Amazon Berkeley Objects catalog subset is included through its [manifest and attribution](data/abo/README.md). The official current release is CC BY 4.0; original images remain externally hosted and the downloader verifies SHA-256. Ten examples each cover Bag, Sandal, Sneaker and Ankle boot, with title-derived proxy labels.
+## Attribution
 
-Run `python -m product_classifier.real_photos --download`. The unchanged Fashion-MNIST model agreed with these proxy labels on **6/40 (15%)** examples and sent **40/40** to human review. This small, non-random four-class sample exposes domain shift; it does not establish general catalog accuracy. No threshold or model was tuned on these photos. See [individual measured predictions](artifacts/real-photo-evaluation.json).
+[OpenAI CLIP](https://github.com/openai/CLIP) uses the MIT license; see `docs/CLIP-LICENSE.txt`. The [model card](https://huggingface.co/openai/clip-vit-base-patch32) describes intended uses and limitations. Amazon Berkeley Objects photographs retain CC BY 4.0 and attribution under `data/`; they are not relicensed. `LICENSE-NEW-CODE` covers the specified new application code only.
 
-## Container and limitations
-
-After training, `docker build -t product-classifier .` and `docker run --rm -p 127.0.0.1:8000:8000 product-classifier`. The artifact is required; an absent model returns 503. Public hosting requires authentication, resource quotas and a deployment-specific review. The original notebook and figures are unchanged.
-
-## Interface preview
-
-![Actual local interface capture](docs/interface.png)
-
-Captured from the running local app in Chrome; the empty upload state is shown.
+![Real catalog upload in Chromium](docs/catalog-demo.png)

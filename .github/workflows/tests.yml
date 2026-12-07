@@ -4,13 +4,14 @@ permissions:
   contents: read
 jobs:
   tests:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install -r requirements-dev.txt
+      - run: pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -r requirements-photo.txt pytest==8.4.0 httpx==0.28.1
       - run: python -m pytest -q
       - run: docker build -t portfolio-test .
       - name: Container startup smoke test
@@ -18,3 +19,6 @@ jobs:
           docker run -d --name app-smoke -p 127.0.0.1:18888:8000 portfolio-test
           trap 'docker logs app-smoke; docker rm -f app-smoke' EXIT
           curl --fail --retry 15 --retry-all-errors --retry-delay 1 --max-time 5 http://127.0.0.1:18888/health
+          python -c "from PIL import Image; Image.new('RGB',(64,64),'red').save('/tmp/smoke.png')"
+          curl --fail --max-time 90 -F file=@/tmp/smoke.png http://127.0.0.1:18888/predict > /tmp/result.json
+          python -c "import json; r=json.load(open('/tmp/result.json')); assert r['needs_review'] is True and 'relative_score' in r and 'confidence' not in r"

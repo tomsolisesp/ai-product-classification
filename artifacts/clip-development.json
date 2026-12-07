@@ -1,0 +1,242 @@
+[
+  {
+    "id": "B005FTM8Y2",
+    "expected": "Bag",
+    "predicted": "Bag",
+    "score": 0.9960067868232727
+  },
+  {
+    "id": "B005RCHCNO",
+    "expected": "Bag",
+    "predicted": "Bag",
+    "score": 0.973736584186554
+  },
+  {
+    "id": "B00ADGNP4O",
+    "expected": "Bag",
+    "predicted": "Bag",
+    "score": 0.9567620158195496
+  },
+  {
+    "id": "B00DUGZFA6",
+    "expected": "Bag",
+    "predicted": "Bag",
+    "score": 0.9971863627433777
+  },
+  {
+    "id": "B00FB50SBU",
+    "expected": "Bag",
+    "predicted": "Bag",
+    "score": 0.9893127083778381
+  },
+  {
+    "id": "B00JM5VOLI",
+    "expected": "Bag",
+    "predicted": "Bag",
+    "score": 0.9897957444190979
+  },
+  {
+    "id": "B00LU7B8X0",
+    "expected": "Bag",
+    "predicted": "Bag",
+    "score": 0.9856481552124023
+  },
+  {
+    "id": "B014492WJE",
+    "expected": "Bag",
+    "predicted": "Bag",
+    "score": 0.9957299828529358
+  },
+  {
+    "id": "B014492Y9W",
+    "expected": "Bag",
+    "predicted": "Bag",
+    "score": 0.9933564066886902
+  },
+  {
+    "id": "B0144KKRR2",
+    "expected": "Bag",
+    "predicted": "Bag",
+    "score": 0.9935544729232788
+  },
+  {
+    "id": "B01MR87CKU",
+    "expected": "Sandal",
+    "predicted": "Sandal",
+    "score": 0.9945191740989685
+  },
+  {
+    "id": "B01MRBGZPY",
+    "expected": "Sneaker",
+    "predicted": "Sneaker",
+    "score": 0.9351778626441956
+  },
+  {
+    "id": "B01MRBH1RC",
+    "expected": "Sandal",
+    "predicted": "Sandal",
+    "score": 0.5140937566757202
+  },
+  {
+    "id": "B01MRBH2CY",
+    "expected": "Sandal",
+    "predicted": "Sandal",
+    "score": 0.960913896560669
+  },
+  {
+    "id": "B01MRBH2Y3",
+    "expected": "Sandal",
+    "predicted": "Sandal",
+    "score": 0.9640359282493591
+  },
+  {
+    "id": "B01MRBH43L",
+    "expected": "Sandal",
+    "predicted": "Sandal",
+    "score": 0.9686699509620667
+  },
+  {
+    "id": "B01MRBH4NC",
+    "expected": "Sandal",
+    "predicted": "Sandal",
+    "score": 0.9846070408821106
+  },
+  {
+    "id": "B01MRBH4NN",
+    "expected": "Sandal",
+    "predicted": "Sandal",
+    "score": 0.8592809438705444
+  },
+  {
+    "id": "B01MRBH545",
+    "expected": "Sandal",
+    "predicted": "Ankle boot",
+    "score": 0.475242018699646
+  },
+  {
+    "id": "B01MRBH57V",
+    "expected": "Sandal",
+    "predicted": "Sandal",
+    "score": 0.9515952467918396
+  },
+  {
+    "id": "B01MRBH5LG",
+    "expected": "Sandal",
+    "predicted": "Sandal",
+    "score": 0.9080796241760254
+  },
+  {
+    "id": "B01MRCXVNW",
+    "expected": "Ankle boot",
+    "predicted": "Ankle boot",
+    "score": 0.9992614388465881
+  },
+  {
+    "id": "B01MSEMSOP",
+    "expected": "Sneaker",
+    "predicted": "Sneaker",
+    "score": 0.8747286200523376
+  },
+  {
+    "id": "B01MT9QQ6Q",
+    "expected": "Sneaker",
+    "predicted": "Sneaker",
+    "score": 0.9873214364051819
+  },
+  {
+    "id": "B01MTEU92P",
+    "expected": "Sneaker",
+    "predicted": "Sneaker",
+    "score": 0.9799529314041138
+  },
+  {
+    "id": "B01MTFU61Q",
+    "expected": "Ankle boot",
+    "predicted": "Ankle boot",
+    "score": 0.9990133047103882
+  },
+  {
+    "id": "B01MUV1G1L",
+    "expected": "Sneaker",
+    "predicted": "Sneaker",
+    "score": 0.8283371329307556
+  },
+  {
+    "id": "B01MUVKTHG",
+    "expected": "Sneaker",
+    "predicted": "Sneaker",
+    "score": 0.8795347809791565
+  },
+  {
+    "id": "B01MUXYRMF",
+    "expected": "Sneaker",
+    "predicted": "Sneaker",
+    "score": 0.8363083600997925
+  },
+  {
+    "id": "B01MYAEQ8N",
+    "expected": "Sneaker",
+    "predicted": "Sneaker",
+    "score": 0.8811324238777161
+  },
+  {
+    "id": "B01MYDNH3G",
+    "expected": "Sneaker",
+    "predicted": "Sneaker",
+    "score": 0.9859288334846497
+  },
+  {
+    "id": "B01MYGTSPQ",
+    "expected": "Sneaker",
+    "predicted": "Sneaker",
+    "score": 0.9067704677581787
+  },
+  {
+    "id": "B01MZAFXQ9",
+    "expected": "Ankle boot",
+    "predicted": "Ankle boot",
+    "score": 0.9964495897293091
+  },
+  {
+    "id": "B01N17US9Z",
+    "expected": "Ankle boot",
+    "predicted": "Ankle boot",
+    "score": 0.9994822144508362
+  },
+  {
+    "id": "B01N3ATSCO",
+    "expected": "Ankle boot",
+    "predicted": "Ankle boot",
+    "score": 0.997560977935791
+  },
+  {
+    "id": "B01N4OPJFV",
+    "expected": "Ankle boot",
+    "predicted": "Ankle boot",
+    "score": 0.996574878692627
+  },
+  {
+    "id": "B06VWTFW49",
+    "expected": "Ankle boot",
+    "predicted": "Ankle boot",
+    "score": 0.9801495671272278
+  },
+  {
+    "id": "B06X1C8FT8",
+    "expected": "Ankle boot",
+    "predicted": "Ankle boot",
+    "score": 0.9952149391174316
+  },
+  {
+    "id": "B06X9GCKYL",
+    "expected": "Ankle boot",
+    "predicted": "Ankle boot",
+    "score": 0.9986767172813416
+  },
+  {
+    "id": "B06X9WNC4Y",
+    "expected": "Ankle boot",
+    "predicted": "Ankle boot",
+    "score": 0.998059093952179
+  }
+]

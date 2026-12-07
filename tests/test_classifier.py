@@ -35,3 +35,26 @@ def test_bad_upload():
         TestClient(app).post("/predict", files={"file": ("x.png", b"bad")}).status_code
         == 400
     )
+
+
+def test_catalog_api_uses_rgb_and_labels_scores_honestly(monkeypatch):
+    from product_classifier import api
+    captured = []
+    def predictor(image):
+        captured.append(image.mode)
+        return {"label": "Bag", "relative_score": .8, "needs_review": True}
+    monkeypatch.setattr(api, "suggest", predictor)
+    data = BytesIO(); Image.new("RGB", (30, 40), "red").save(data, format="PNG")
+    result = TestClient(app).post("/predict", files={"file": ("red.png", data.getvalue())})
+    assert result.status_code == 200
+    assert captured == ["RGB"]
+    assert result.json()["needs_review"] is True
+    assert "confidence" not in result.json()
+
+
+def test_missing_photo_model_is_service_unavailable(monkeypatch):
+    from product_classifier import api
+    def unavailable(image): raise FileNotFoundError()
+    monkeypatch.setattr(api, "suggest", unavailable)
+    data = BytesIO(); Image.new("RGB", (30, 40)).save(data, format="PNG")
+    assert TestClient(app).post("/predict", files={"file": ("x.png", data.getvalue())}).status_code == 503
