@@ -1,5 +1,7 @@
 # Product classification with human review
 
+[![Tests](https://github.com/tomsolisesp/ai-product-classification/actions/workflows/tests.yml/badge.svg?branch=codex%2Fportfolio-improvements-2026-12-07)](https://github.com/tomsolisesp/ai-product-classification/actions/workflows/tests.yml)
+
 Train a Fashion-MNIST CNN, export it as a Keras model and serve image classification through FastAPI. Product photos are always flagged for review because the training domain is 28×28 grayscale clothing images. Confidence is not a calibrated probability of correctness.
 
 ## Run
@@ -33,3 +35,9 @@ The API accepts real images but does not claim production accuracy on them. A pr
 ## Container and limitations
 
 After training, `docker build -t product-classifier .` and `docker run --rm -p 127.0.0.1:8000:8000 product-classifier`. The artifact is required; an absent model returns 503. Public hosting requires authentication, resource quotas and a deployment-specific review. The original notebook and figures are unchanged.
+
+## Interface preview
+
+![Actual local interface capture](docs/interface.png)
+
+Captured from the running local app in Chrome; the empty upload state is shown.
