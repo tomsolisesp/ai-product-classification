@@ -1,0 +1,329 @@
+{
+  "source": "Amazon Berkeley Objects",
+  "count": 40,
+  "title_label_agreement": 0.15,
+  "human_review_fraction": 1.0,
+  "limitation": "Four classes, convenience sample, title-derived labels; not a representative benchmark. No tuning or retraining on these examples.",
+  "rows": [
+    {
+      "item_id": "B005FTM8Y2",
+      "title_derived_label": "Bag",
+      "predicted": "Bag",
+      "confidence": 0.9979571104049683,
+      "needs_review": true,
+      "matches_title_label": true
+    },
+    {
+      "item_id": "B005RCHCNO",
+      "title_derived_label": "Bag",
+      "predicted": "Pullover",
+      "confidence": 0.6293704509735107,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B00ADGNP4O",
+      "title_derived_label": "Bag",
+      "predicted": "Bag",
+      "confidence": 0.803181529045105,
+      "needs_review": true,
+      "matches_title_label": true
+    },
+    {
+      "item_id": "B00DUGZFA6",
+      "title_derived_label": "Bag",
+      "predicted": "T-shirt/top",
+      "confidence": 0.6769269704818726,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B00FB50SBU",
+      "title_derived_label": "Bag",
+      "predicted": "Bag",
+      "confidence": 0.6017847657203674,
+      "needs_review": true,
+      "matches_title_label": true
+    },
+    {
+      "item_id": "B00JM5VOLI",
+      "title_derived_label": "Bag",
+      "predicted": "Bag",
+      "confidence": 0.5828545093536377,
+      "needs_review": true,
+      "matches_title_label": true
+    },
+    {
+      "item_id": "B00LU7B8X0",
+      "title_derived_label": "Bag",
+      "predicted": "Bag",
+      "confidence": 0.9986253976821899,
+      "needs_review": true,
+      "matches_title_label": true
+    },
+    {
+      "item_id": "B014492WJE",
+      "title_derived_label": "Bag",
+      "predicted": "Pullover",
+      "confidence": 0.6266413927078247,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B014492Y9W",
+      "title_derived_label": "Bag",
+      "predicted": "Bag",
+      "confidence": 0.4498683214187622,
+      "needs_review": true,
+      "matches_title_label": true
+    },
+    {
+      "item_id": "B0144KKRR2",
+      "title_derived_label": "Bag",
+      "predicted": "Trouser",
+      "confidence": 0.9114944934844971,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MR87CKU",
+      "title_derived_label": "Sandal",
+      "predicted": "Ankle boot",
+      "confidence": 0.5948581695556641,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MRBGZPY",
+      "title_derived_label": "Sneaker",
+      "predicted": "T-shirt/top",
+      "confidence": 0.545116662979126,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MRBH1RC",
+      "title_derived_label": "Sandal",
+      "predicted": "Pullover",
+      "confidence": 0.9433311223983765,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MRBH2CY",
+      "title_derived_label": "Sandal",
+      "predicted": "Bag",
+      "confidence": 0.49002841114997864,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MRBH2Y3",
+      "title_derived_label": "Sandal",
+      "predicted": "Shirt",
+      "confidence": 0.21143671870231628,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MRBH43L",
+      "title_derived_label": "Sandal",
+      "predicted": "Trouser",
+      "confidence": 0.4516030550003052,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MRBH4NC",
+      "title_derived_label": "Sandal",
+      "predicted": "T-shirt/top",
+      "confidence": 0.6988617777824402,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MRBH4NN",
+      "title_derived_label": "Sandal",
+      "predicted": "Ankle boot",
+      "confidence": 0.9105541706085205,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MRBH545",
+      "title_derived_label": "Sandal",
+      "predicted": "Pullover",
+      "confidence": 0.5369356274604797,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MRBH57V",
+      "title_derived_label": "Sandal",
+      "predicted": "Pullover",
+      "confidence": 0.4805573523044586,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MRBH5LG",
+      "title_derived_label": "Sandal",
+      "predicted": "Pullover",
+      "confidence": 0.97002774477005,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MRCXVNW",
+      "title_derived_label": "Ankle boot",
+      "predicted": "Bag",
+      "confidence": 0.9236827492713928,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MSEMSOP",
+      "title_derived_label": "Sneaker",
+      "predicted": "Bag",
+      "confidence": 0.7816516160964966,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MT9QQ6Q",
+      "title_derived_label": "Sneaker",
+      "predicted": "T-shirt/top",
+      "confidence": 0.95302414894104,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MTEU92P",
+      "title_derived_label": "Sneaker",
+      "predicted": "T-shirt/top",
+      "confidence": 0.5565835237503052,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MTFU61Q",
+      "title_derived_label": "Ankle boot",
+      "predicted": "Bag",
+      "confidence": 0.9697895646095276,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MUV1G1L",
+      "title_derived_label": "Sneaker",
+      "predicted": "Bag",
+      "confidence": 0.5326878428459167,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MUVKTHG",
+      "title_derived_label": "Sneaker",
+      "predicted": "Bag",
+      "confidence": 0.7296335101127625,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MUXYRMF",
+      "title_derived_label": "Sneaker",
+      "predicted": "Bag",
+      "confidence": 0.9913254380226135,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MYAEQ8N",
+      "title_derived_label": "Sneaker",
+      "predicted": "Pullover",
+      "confidence": 0.42809587717056274,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MYDNH3G",
+      "title_derived_label": "Sneaker",
+      "predicted": "Bag",
+      "confidence": 0.9766843318939209,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MYGTSPQ",
+      "title_derived_label": "Sneaker",
+      "predicted": "Bag",
+      "confidence": 0.9952383041381836,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01MZAFXQ9",
+      "title_derived_label": "Ankle boot",
+      "predicted": "T-shirt/top",
+      "confidence": 0.5688256025314331,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01N17US9Z",
+      "title_derived_label": "Ankle boot",
+      "predicted": "Bag",
+      "confidence": 0.9608784317970276,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01N3ATSCO",
+      "title_derived_label": "Ankle boot",
+      "predicted": "Bag",
+      "confidence": 0.7479112148284912,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B01N4OPJFV",
+      "title_derived_label": "Ankle boot",
+      "predicted": "Bag",
+      "confidence": 0.9644556641578674,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B06VWTFW49",
+      "title_derived_label": "Ankle boot",
+      "predicted": "Bag",
+      "confidence": 0.6544025540351868,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B06X1C8FT8",
+      "title_derived_label": "Ankle boot",
+      "predicted": "T-shirt/top",
+      "confidence": 0.4826265871524811,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B06X9GCKYL",
+      "title_derived_label": "Ankle boot",
+      "predicted": "T-shirt/top",
+      "confidence": 0.7076794505119324,
+      "needs_review": true,
+      "matches_title_label": false
+    },
+    {
+      "item_id": "B06X9WNC4Y",
+      "title_derived_label": "Ankle boot",
+      "predicted": "Bag",
+      "confidence": 0.9891384243965149,
+      "needs_review": true,
+      "matches_title_label": false
+    }
+  ]
+}

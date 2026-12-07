@@ -1,0 +1,369 @@
+{
+  "source": "Amazon Berkeley Objects",
+  "source_page": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html",
+  "license": "CC-BY-4.0",
+  "retrieved": "2026-12-07",
+  "selection": "First ten unique main-image IDs per mapped label sorted by item_id, using English product titles. Labels are title-derived proxies, not independently adjudicated.",
+  "images": [
+    {
+      "item_id": "B005FTM8Y2",
+      "title": "Classic Accessories Veranda Water-Resistant 24 Inch Jumbo Log Tote",
+      "label": "Bag",
+      "image_id": "8143Df+YcIL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/40/40b4b334.jpg",
+      "file": "images/B005FTM8Y2.jpg",
+      "sha256": "bfe98698d74ee08290897a0d869208219c2d993602355d5c5fef1c1d7e69e5c7"
+    },
+    {
+      "item_id": "B005RCHCNO",
+      "title": "",
+      "label": "Bag",
+      "image_id": "91TUObyrhJL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/f5/f5f7cf3e.jpg",
+      "file": "images/B005RCHCNO.jpg",
+      "sha256": "5247cd5c550ddba83bf9785c03205e520edb2c2cf4fab430948bad20fef36cf1"
+    },
+    {
+      "item_id": "B00ADGNP4O",
+      "title": "",
+      "label": "Bag",
+      "image_id": "91SyMpyms1L",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/8b/8b70db6d.jpg",
+      "file": "images/B00ADGNP4O.jpg",
+      "sha256": "d3a6dcc637ddc6f136230b46fac42c661223dad11d97e88f7688d2121af78877"
+    },
+    {
+      "item_id": "B00DUGZFA6",
+      "title": "AmazonBasics 11.6-Inch Laptop and iPad Tablet Shoulder Bag Carrying Case, Black, 1-Pack",
+      "label": "Bag",
+      "image_id": "91Hy5yHBr1L",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/25/25d11ad1.jpg",
+      "file": "images/B00DUGZFA6.jpg",
+      "sha256": "11b69113a2af598f77d06f6d4abb8e9050af2508057a585381606985341d4843"
+    },
+    {
+      "item_id": "B00FB50SBU",
+      "title": "AmazonBasics Laptop and Tablet Case",
+      "label": "Bag",
+      "image_id": "81NMrn-it2L",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/8a/8aa66163.jpg",
+      "file": "images/B00FB50SBU.jpg",
+      "sha256": "9ae10e3c8b944da2fea7262d6a8024fb95070a4b30a31ceab06a54d4edc29674"
+    },
+    {
+      "item_id": "B00JM5VOLI",
+      "title": "",
+      "label": "Bag",
+      "image_id": "91Fm9+GVTcL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/86/86550aa8.jpg",
+      "file": "images/B00JM5VOLI.jpg",
+      "sha256": "97730149dd5d4cbf053b8a194378b12620320eee27cdbac8a41a0f8a38d2cc60"
+    },
+    {
+      "item_id": "B00LU7B8X0",
+      "title": "AmazonBasics 17.3-Inch HP Laptop Case Bag, Black, 1-Pack",
+      "label": "Bag",
+      "image_id": "91tDRFZxq4L",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/f1/f18d61a9.jpg",
+      "file": "images/B00LU7B8X0.jpg",
+      "sha256": "8b8ec70b7f955222455fe209dba5bfbb627a59d3538ef3475c9af991e194aba0"
+    },
+    {
+      "item_id": "B014492WJE",
+      "title": "",
+      "label": "Bag",
+      "image_id": "81ZxH8VaRjL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/7b/7bd880af.jpg",
+      "file": "images/B014492WJE.jpg",
+      "sha256": "f91a8126116791954bfb73b351b553ceee3f8ff5d308fa591dfab367046aee8e"
+    },
+    {
+      "item_id": "B014492Y9W",
+      "title": "SOCIETY NEW YORK Women's Mini Bag, Sand",
+      "label": "Bag",
+      "image_id": "71lzCPlOUmL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/90/90cbd66e.jpg",
+      "file": "images/B014492Y9W.jpg",
+      "sha256": "e7f4274be69a894a9e4c906c2b4994fd817798d9ce3c3dec3758964d80b76410"
+    },
+    {
+      "item_id": "B0144KKRR2",
+      "title": "",
+      "label": "Bag",
+      "image_id": "81HV-jxYHqL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/a2/a2c031d9.jpg",
+      "file": "images/B0144KKRR2.jpg",
+      "sha256": "74165609b2aafda7c6e74e4b7e590c08e5ed1e42d9f07676fbae969fe2db0146"
+    },
+    {
+      "item_id": "B01MR87CKU",
+      "title": "Amazon brand: RED WAGON Girls' Shiny Strappy Sandals",
+      "label": "Sandal",
+      "image_id": "71oXncAS4YL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/d4/d42d0e11.jpg",
+      "file": "images/B01MR87CKU.jpg",
+      "sha256": "5d1eadd4b5f866a58f243bbc4f6340abb6ca30cf5803480694f17f8aa77b2217"
+    },
+    {
+      "item_id": "B01MRBGZPY",
+      "title": "Amazon Brand - The Fix Women's Jaylene Slip Fashion Sneaker, Light Rose Metallic, 9.5 B US",
+      "label": "Sneaker",
+      "image_id": "61fsW32jJvL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/2d/2d13d3f1.jpg",
+      "file": "images/B01MRBGZPY.jpg",
+      "sha256": "47bfe1046ca0eb0ad4327d8da9508eb965fad3a32066538ef42395fa675f7736"
+    },
+    {
+      "item_id": "B01MRBH1RC",
+      "title": "Amazon Brand - The Fix Women's Foley Tassel Slide Sandal, Bright Orange, 9.5 B US",
+      "label": "Sandal",
+      "image_id": "61XaSxbZ5gL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/ed/edfcf062.jpg",
+      "file": "images/B01MRBH1RC.jpg",
+      "sha256": "abfcb22503b3ff941c7787e45119c6dac4f9abb20f90e1d13bf5e0e41032c307"
+    },
+    {
+      "item_id": "B01MRBH2CY",
+      "title": "Amazon Brand - The Fix Women's Cantu Ruffle Ankle Wrap Dress Sandal, Mushroom, 11 B US",
+      "label": "Sandal",
+      "image_id": "81wD7336REL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/1a/1ab76f09.jpg",
+      "file": "images/B01MRBH2CY.jpg",
+      "sha256": "1084e1f504e6cdca342973618f18b0175700986b9567cb7f89df24a40653037e"
+    },
+    {
+      "item_id": "B01MRBH2Y3",
+      "title": "Amazon Brand - The Fix Women's Dawson Stud Heel Dress Sandal",
+      "label": "Sandal",
+      "image_id": "81cAjUIm3BL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/dd/dde9ee7b.jpg",
+      "file": "images/B01MRBH2Y3.jpg",
+      "sha256": "23b89a75394ecf50386f228b2f86e28293c8cab3214de64baf652bba16ac887c"
+    },
+    {
+      "item_id": "B01MRBH43L",
+      "title": "Amazon Brand - The Fix Women's Jackson Rope-Tie Block Heel Dress Sandal,Graphite Grey,8.5 B US",
+      "label": "Sandal",
+      "image_id": "81v3ThqIrTL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/4b/4bc6adc0.jpg",
+      "file": "images/B01MRBH43L.jpg",
+      "sha256": "fd7bb82e4fd520c99504ce5f481277bc8eafd2963633fb893bed613aded0a3d5"
+    },
+    {
+      "item_id": "B01MRBH4NC",
+      "title": "The Fix Amazon Brand Women's Upson Double Buckle Studded Footbed Platform Slide Sandal, Black, 8.5 B US",
+      "label": "Sandal",
+      "image_id": "71apDq7LBCL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/79/790b1b94.jpg",
+      "file": "images/B01MRBH4NC.jpg",
+      "sha256": "876629a6df55f6e496f8938bcb9caae6f4eec0f23e689249b4c9995f2322d78f"
+    },
+    {
+      "item_id": "B01MRBH4NN",
+      "title": "Amazon Brand - The Fix Women's Cantu Ruffle Ankle Wrap Dress Sandal, Petal Blush, 11 B US",
+      "label": "Sandal",
+      "image_id": "81Tp6q1HHlL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/69/694c0e3d.jpg",
+      "file": "images/B01MRBH4NN.jpg",
+      "sha256": "37362c32237a50bd1a0e28bda38c94494bcd808c42fd81b4c90138b6b1d229c3"
+    },
+    {
+      "item_id": "B01MRBH545",
+      "title": "Amazon Brand - The Fix Women's Finley Dome Stud Slide Sandal,Fuchsia,8.5 B US",
+      "label": "Sandal",
+      "image_id": "61U7JqCmWJL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/1b/1bd2c2d5.jpg",
+      "file": "images/B01MRBH545.jpg",
+      "sha256": "5e95b55c34f573452c49542c1a7150a117c7b28e168e62561ee7226e67786799"
+    },
+    {
+      "item_id": "B01MRBH57V",
+      "title": "Amazon Brand - The Fix Women's Jackson Rope-Tie Block Heel Dress Sandal,Black,10 B US",
+      "label": "Sandal",
+      "image_id": "81I6sLKVLPL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/e7/e700adad.jpg",
+      "file": "images/B01MRBH57V.jpg",
+      "sha256": "1a1bdb9e525514d92319c19fecab6f56e0465229ff1c1544fba537fa32e6a656"
+    },
+    {
+      "item_id": "B01MRBH5LG",
+      "title": "Amazon Brand - The Fix Women's Finley Dome Stud Slide Sandal,Black,7 B US",
+      "label": "Sandal",
+      "image_id": "617Pr47QCoL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/b8/b8445cf4.jpg",
+      "file": "images/B01MRBH5LG.jpg",
+      "sha256": "00deaf379b5aefcce3f5622211e5fb172841740a264ef6a3eb993c3155a2e1ed"
+    },
+    {
+      "item_id": "B01MRCXVNW",
+      "title": "206 Collective Women's Ballard Chelsea Ankle Boot, Black/Black Leather, 8 B US",
+      "label": "Ankle boot",
+      "image_id": "71HcCuG1qTL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/c6/c6550faf.jpg",
+      "file": "images/B01MRCXVNW.jpg",
+      "sha256": "72d5f79be4c3db111fb5ccb7aa5a6b9dd92123a376c4b1d2701c00e397063a00"
+    },
+    {
+      "item_id": "B01MSEMSOP",
+      "title": "Amazon Brand: Red Wagon Boys' High-Top Sneakers",
+      "label": "Sneaker",
+      "image_id": "71gFHS8wOjL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/11/11741ce1.jpg",
+      "file": "images/B01MSEMSOP.jpg",
+      "sha256": "5316378300599f10775f72c6ac6c3627571ba1c6d4ab5a00a25d2ad252d0dffa"
+    },
+    {
+      "item_id": "B01MT9QQ6Q",
+      "title": "find. Boys sneaker with three tabs, blue (cobalt), 29 EU",
+      "label": "Sneaker",
+      "image_id": "81-vrE2ChTL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/14/148d6d5e.jpg",
+      "file": "images/B01MT9QQ6Q.jpg",
+      "sha256": "ee01e5064d32ad71385211b63721c0d7358c94ea6b7c24acebe89d7761d67b9f"
+    },
+    {
+      "item_id": "B01MTEU92P",
+      "title": "The Fix Amazon Brand Women's Luna Jogger Fashion Sneaker, Black Multi, 8 B US",
+      "label": "Sneaker",
+      "image_id": "81+PyW+c6zL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/9c/9c546270.jpg",
+      "file": "images/B01MTEU92P.jpg",
+      "sha256": "a7175296680ad5773e5bc8ae0aba666d9d22a8cb14d67e340184e3556d111cad"
+    },
+    {
+      "item_id": "B01MTFU61Q",
+      "title": "206 Collective Women's Ballard Chelsea Ankle Boot, Chocolate Brown, 7 B US",
+      "label": "Ankle boot",
+      "image_id": "71VJMLZQw4L",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/b6/b6daf0e8.jpg",
+      "file": "images/B01MTFU61Q.jpg",
+      "sha256": "8251ed3eaf0e4ea90c591eeac3f151bd0c65133e1cd1dce04153426e430f3c9a"
+    },
+    {
+      "item_id": "B01MUV1G1L",
+      "title": "Amazon Brand - 206 Collective Women's Cooper Perforated Slip-on Fashion Sneaker, Rose Gold/Metallic, 10 B US",
+      "label": "Sneaker",
+      "image_id": "71EIl91D0kL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/b8/b8cd4ac8.jpg",
+      "file": "images/B01MUV1G1L.jpg",
+      "sha256": "310d07d72e83fbd5ed50f51365c1429cabf77722d0a12c46e22e20fa528f5ee9"
+    },
+    {
+      "item_id": "B01MUVKTHG",
+      "title": "206 Collective Women's Cooper Perforated Slip-on Fashion Sneaker, Buff, 8.5 B US",
+      "label": "Sneaker",
+      "image_id": "71g3xYdvwiL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/72/725967f5.jpg",
+      "file": "images/B01MUVKTHG.jpg",
+      "sha256": "f8922e165795f09416f8ee24a86128cf38ee73d0d017025ef28cef7505bbb072"
+    },
+    {
+      "item_id": "B01MUXYRMF",
+      "title": "206 Collective Amazon Brand Men's Shaw Slip-on Fashion Sneaker, Stone, 14 D US",
+      "label": "Sneaker",
+      "image_id": "71Av62NnBqL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/70/702f7fe5.jpg",
+      "file": "images/B01MUXYRMF.jpg",
+      "sha256": "93e0b3374e1db3d33095e778c97e9e69936e374b9f17d3943704e880d7cec012"
+    },
+    {
+      "item_id": "B01MYAEQ8N",
+      "title": "Red Wagon Boys Sneaker with Three Flaps",
+      "label": "Sneaker",
+      "image_id": "812VNZ-tLTL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/d5/d5d0c07e.jpg",
+      "file": "images/B01MYAEQ8N.jpg",
+      "sha256": "5b4b63f4776d61d0720cb805866377e6a6d27ff99f742aa98ebfb34e460a0fd1"
+    },
+    {
+      "item_id": "B01MYDNH3G",
+      "title": "The Fix Women's Tanner Creeper Fashion Sneaker, Bluebird Grey, 7 B US",
+      "label": "Sneaker",
+      "image_id": "8121xW2OFFL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/01/0188e3ee.jpg",
+      "file": "images/B01MYDNH3G.jpg",
+      "sha256": "c9c1e422420c6ebba19036707238b1b3a7bb5c64eab59ba216184d03ca872dfb"
+    },
+    {
+      "item_id": "B01MYGTSPQ",
+      "title": "206 Collective Amazon Brand Men's Shaw Slip-on Fashion Sneaker, Black, 10.5 D US",
+      "label": "Sneaker",
+      "image_id": "71CryPoCiIL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/37/37e2cb4b.jpg",
+      "file": "images/B01MYGTSPQ.jpg",
+      "sha256": "af4a23303d092034f94bfad3dd9c368f9b4cd2a3fa059e2fadcb7887fce9b2c2"
+    },
+    {
+      "item_id": "B01MZAFXQ9",
+      "title": "FIND Women's Ankle Boots in Suede Cowboy Style, Green (Khaki), 3 UK",
+      "label": "Ankle boot",
+      "image_id": "81hLqB628XL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/ae/aea8a09b.jpg",
+      "file": "images/B01MZAFXQ9.jpg",
+      "sha256": "61f66d8c3512ec2ca63e88ea6e9c8721bd33464f6d7b7a10007e43597bbff1d2"
+    },
+    {
+      "item_id": "B01N17US9Z",
+      "title": "206 Collective Women's Ballard Chelsea Ankle Boot, Black, 5.5 B US",
+      "label": "Ankle boot",
+      "image_id": "71UeJBKrETL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/81/81644292.jpg",
+      "file": "images/B01N17US9Z.jpg",
+      "sha256": "e36089c24fe76bd8a141ea23dede12cfa8be07f0b2a90da8f711a60e13f7d6fa"
+    },
+    {
+      "item_id": "B01N3ATSCO",
+      "title": "206 Collective Women's Ballard Chelsea Ankle Boot, Black, 12 B US",
+      "label": "Ankle boot",
+      "image_id": "41HpEzUkAmL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/36/3662d979.jpg",
+      "file": "images/B01N3ATSCO.jpg",
+      "sha256": "8cb67d7f756670b069a1a8c38104892161d1514fe794fbd55c0feec0685f5483"
+    },
+    {
+      "item_id": "B01N4OPJFV",
+      "title": "find. Women's Ankle Boots in Suede Cowboy Style, Grey (Grey), 7 UK",
+      "label": "Ankle boot",
+      "image_id": "81ctNC2aIPL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/7c/7c668804.jpg",
+      "file": "images/B01N4OPJFV.jpg",
+      "sha256": "f97d9a160ea9989ea328097c7abb2ef89674a65f0f93c6bcbbcc7831516b7dde"
+    },
+    {
+      "item_id": "B06VWTFW49",
+      "title": "Amazon Brand - find. Women\u2019s Ankle Boots with Platform and High Heel, Pink (Nude), US 10.5",
+      "label": "Ankle boot",
+      "image_id": "817OwlBIqZL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/3c/3c74723b.jpg",
+      "file": "images/B06VWTFW49.jpg",
+      "sha256": "0ac3f2df1f5de33abe539cc9daf9bc2a1307a8095dba81d09b09fe44bc89aa69"
+    },
+    {
+      "item_id": "B06X1C8FT8",
+      "title": "FIND Women's Ankle Boots with Zips and Colour Block Straps",
+      "label": "Ankle boot",
+      "image_id": "81AZRgTw7HL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/e6/e677ed36.jpg",
+      "file": "images/B06X1C8FT8.jpg",
+      "sha256": "4db949661ce276d6e044af5445f79522f8b027ef7e167145ab5e09239a5658d0"
+    },
+    {
+      "item_id": "B06X9GCKYL",
+      "title": "Amazon Brand - find. Women's Ankle Boots with Open-Toe and Lace Up, Black (Black), US 10.5",
+      "label": "Ankle boot",
+      "image_id": "81PeHApTz1L",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/12/12dfc911.jpg",
+      "file": "images/B06X9GCKYL.jpg",
+      "sha256": "af017061ecdd2037a26aa14ac2f6c30a62aeaece894d0daac4f2b77535f721bd"
+    },
+    {
+      "item_id": "B06X9WNC4Y",
+      "title": "find. Women's Buck Ankle Boots Brown (Brown 03) 3 UK (36 EU)",
+      "label": "Ankle boot",
+      "image_id": "71M9QRZVywL",
+      "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/small/5e/5ebf80d1.jpg",
+      "file": "images/B06X9WNC4Y.jpg",
+      "sha256": "b1fc53c87e96345e53a2c3a47a61ad6ef232f31a6d404d670fc4417858ae16be"
+    }
+  ]
+}
