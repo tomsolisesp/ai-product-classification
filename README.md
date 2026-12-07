@@ -1,17 +1,35 @@
-# Which clothing categories does an image classifier confuse?
+# Product classification with human review
 
-**Tomás Solís**
+Train a Fashion-MNIST CNN, export it as a Keras model and serve image classification through FastAPI. Product photos are always flagged for review because the training domain is 28×28 grayscale clothing images. Confidence is not a calibrated probability of correctness.
 
-I trained a convolutional neural network to classify clothing and accessories into ten categories. I wanted to know whether overall accuracy was enough to decide which catalog labels needed a second look. The model correctly classified **9,036 of 10,000 test images (90.36%)**. It recognized **658 of 1,000 shirts (65.8%)**.
+## Run
 
-## Where the model made mistakes
+```bash
+python3.11 -m venv .venv
+. .venv/bin/activate
+pip install -r requirements-dev.txt
+python -m product_classifier.train --epochs 8
+python -m pytest -q
+uvicorn product_classifier.api:app --host 127.0.0.1 --port 8000
+```
 
-Of the 1,000 shirts, the model labeled 170 as T-shirts/tops and 66 as pullovers. Coats were the second-hardest category, with 839 correct predictions out of 1,000. I would start a catalog review with shirt and T-shirt labels. Before automating tagging, I would repeat the evaluation on actual product photos. Fashion-MNIST uses 28 × 28 grayscale images.
+Open localhost:8000 to upload an image; `/docs` describes the API. Training exports `artifacts/model.keras`, its SHA-256, a confusion matrix, per-class precision/recall/F1, and a validation-selected confidence threshold. The test set is used only after threshold selection. Previous notebook scores are retained in [original study](docs/original-study.md), not reported as new results.
 
-![Confusion matrix showing true and predicted labels for all ten Fashion-MNIST categories](confusion-matrix.png)
+## Architecture
 
-## How I selected the model
+```mermaid
+flowchart LR
+ A[Fashion-MNIST] --> B[Stratified training / validation]
+ B --> C[CNN and threshold selection]
+ C --> D[Keras artifact and held-out metrics]
+ D --> E[FastAPI image endpoint]
+ E --> F[Suggested label and human review]
+```
 
-I used 48,000 images for training, 12,000 for validation, and 10,000 for testing. I compared a baseline CNN, training and regularization variants, and MobileNetV2. The CNN with dropout and batch normalization had the highest validation accuracy (90.87%). I also used Grad-CAM to explore which parts of an image contributed to a prediction.
+## Real product photos
 
-[Explore the notebook](fashion-classification.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/tomsolisesp/ecommerce-fashion-classification/blob/main/fashion-classification.ipynb) · [Fashion-MNIST data from Zalando Research](https://github.com/zalandoresearch/fashion-mnist)
+The API accepts real images but does not claim production accuracy on them. A properly licensed, category-mapped commercial-photo evaluation set is still needed. Fashionpedia uses multiple image licenses; its annotation license must not be mistaken for a blanket image license. No unverified commercial photographs are redistributed. See [Fashionpedia](https://github.com/cvdfoundation/fashionpedia) and [Fashion-MNIST attribution](https://github.com/zalandoresearch/fashion-mnist).
+
+## Container and limitations
+
+After training, `docker build -t product-classifier .` and `docker run --rm -p 127.0.0.1:8000:8000 product-classifier`. The artifact is required; an absent model returns 503. Public hosting requires authentication, resource quotas and a deployment-specific review. The original notebook and figures are unchanged.
