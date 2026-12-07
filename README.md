@@ -30,7 +30,9 @@ flowchart LR
 
 ## Real product photos
 
-The API accepts real images but does not claim production accuracy on them. A properly licensed, category-mapped commercial-photo evaluation set is still needed. Fashionpedia uses multiple image licenses; its annotation license must not be mistaken for a blanket image license. No unverified commercial photographs are redistributed. See [Fashionpedia](https://github.com/cvdfoundation/fashionpedia) and [Fashion-MNIST attribution](https://github.com/zalandoresearch/fashion-mnist).
+A reproducible 40-photo Amazon Berkeley Objects catalog subset is included through its [manifest and attribution](data/abo/README.md). The official current release is CC BY 4.0; original images remain externally hosted and the downloader verifies SHA-256. Ten examples each cover Bag, Sandal, Sneaker and Ankle boot, with title-derived proxy labels.
+
+Run `python -m product_classifier.real_photos --download`. The unchanged Fashion-MNIST model agreed with these proxy labels on **6/40 (15%)** examples and sent **40/40** to human review. This small, non-random four-class sample exposes domain shift; it does not establish general catalog accuracy. No threshold or model was tuned on these photos. See [individual measured predictions](artifacts/real-photo-evaluation.json).
 
 ## Container and limitations
 
